@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "classes": {
+    "one_hand": {
+      "hands": "right",
+      "pose": { "right": "fist" },
+      "wrist": { "flex": 45, "dev": 25 }
+    },
+    "one_hand_shield": {
+      "hands": "right+shield",
+      "pose": { "right": "fist", "left": "fist" },
+      "wrist": { "flex": 45, "dev": 25 }
+    },
+    "pistol": {
+      "hands": "right",
+      "pose": { "right": "trigger" },
+      "wrist": { "flex": 30, "dev": 20 }
+    },
+    "rifle": {
+      "hands": "both",
+      "pose": { "right": "trigger", "left": "cup" },
+      "wrist": { "flex": 35, "dev": 20 },
+      "pole": { "left": [0.4, -1.0, -0.2] },
+      "stance": { "butt": [0.045, -0.03, 0.05], "low_pitch": -38, "aim_pitch": 2, "yaw": 5, "aim_clips": ["attack", "charge", "fire"], "head_look": { "weight": 1.0, "tilt": 8 } }
+    },
+    "heavy_two_hand": {
+      "hands": "both",
+      "pose": { "right": "fist", "left": "fist" },
+      "wrist": { "flex": 55, "dev": 30 },
+      "pole": { "left": [0.6, -1.0, -0.4] }
+    },
+    "heavy_one_hand": {
+      "hands": "right",
+      "pose": { "right": "fist", "left": "fist" },
+      "wrist": { "flex": 55, "dev": 30 },
+      "pole": { "left": [0.6, -1.0, -0.4] },
+      "two_hand_clips": ["charged_fire"],
+      "carry_out_deg": 10
+    },
+    "tube": {
+      "hands": "both",
+      "pose": { "right": "trigger", "left": "cup" },
+      "wrist": { "flex": 35, "dev": 20 },
+      "pole": { "left": [0.5, -1.0, 0.0] },
+      "stance": { "butt": [0.045, -0.03, 0.05], "low_pitch": -38, "aim_pitch": 8, "yaw": 5, "aim_clips": ["attack", "charge", "fire"], "head_look": { "weight": 1.0, "tilt": 8 } }
+    },
+    "shield": {
+      "hands": "left",
+      "pose": { "left": "fist" },
+      "wrist": { "flex": 20, "dev": 15 }
+    }
+  },
+  "poses": {
+    "fist": [0.8, 1.0, 1.0, 1.0, 1.0],
+    "trigger": [0.7, 0.25, 1.0, 1.0, 1.0],
+    "cup": [0.45, 0.55, 0.65, 0.7, 0.75],
+    "open": [0.0, 0.0, 0.0, 0.0, 0.0]
+  },
+  "weapons": {
+    "war-pick": {
+      "model": "shieldbearer_weapon.glb",
+      "class": "one_hand_shield",
+      "length": 0.85,
+      "grip": { "at": [0.3, 0.075, 0.0], "axis": [-1, 0, 0], "front": [0, -1, 0] },
+      "tip": [-1, 0, 0]
+    },
+    "riot-shield": {
+      "model": "shieldbearer_offhand.glb",
+      "class": "shield",
+      "length": 0.9,
+      "mount": { "strap": [0.2, 0.0, -0.13], "handle": [-0.09, 0.026, -0.095], "arm": [-1, 0, 0], "face": [0, 0, 1] }
+    },
+    "hatchet": {
+      "model": "skirmisher_offhand.glb",
+      "class": "one_hand_shield",
+      "length": 0.6,
+      "grip": { "at": [0.15, 0.11, 0.0], "axis": [-1, 0, 0], "front": [0, -1, 0] },
+      "tip": [-1, 0, 0]
+    },
+    "stamp-mace": {
+      "model": "storekeeper_weapon.glb",
+      "class": "one_hand_shield",
+      "length": 0.9,
+      "grip": { "at": [-0.03, -0.27, 0.31], "axis": [0.05, 0.72, -0.69], "front": [0, -0.684, -0.727] },
+      "tip": [0.05, 0.72, -0.69]
+    },
+    "marksman-rifle": {
+      "model": "shooter_weapon.glb",
+      "class": "rifle",
+      "length": 1.15,
+      "grip": { "at": [0.31, -0.03, -0.02], "axis": [-0.4, 0.92, 0], "front": [-0.92, -0.4, 0] },
+      "foregrip": { "at": [-0.04, -0.017, -0.019], "axis": [-1, 0, 0], "front": [0, 0, -1] },
+      "tip": [-1, 0, 0]
+    },
+    "launcher": {
+      "model": "bombard_weapon.glb",
+      "class": "tube",
+      "length": 0.8,
+      "grip": { "at": [0.28, -0.12, 0.0], "axis": [-0.5, 0.87, 0], "front": [-0.87, -0.5, 0] },
+      "foregrip": { "at": [-0.12, -0.032, 0.0], "axis": [-1, 0.05, 0], "front": [0, 0, -1] },
+      "tip": [-1, 0, 0]
+    },
+    "scrap-cleaver": {
+      "model": "brute_weapon.glb",
+      "class": "heavy_one_hand",
+      "length": 1.25,
+      "grip": { "at": [0.26, 0.0, 0.0], "axis": [-1, 0, 0], "front": [0, -1, 0] },
+      "foregrip": { "at": [0.09, 0.0, 0.0], "axis": [-1, 0, 0], "front": [0, -1, 0] },
+      "tip": [-1, 0, 0]
+    },
+    "barrier-beam": {
+      "model": "tollkeeper_weapon.glb",
+      "class": "heavy_one_hand",
+      "length": 1.4,
+      "grip": { "at": [0.0, 0.11, -0.46], "axis": [0, -0.16, 0.99], "front": [0, -0.987, -0.16] },
+      "foregrip": { "at": [0.0, 0.095, -0.33], "axis": [0, -0.16, 0.99], "front": [0, -0.987, -0.16] },
+      "tip": [0, -0.16, 0.99]
+    }
+  }
+}
